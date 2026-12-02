@@ -50,3 +50,4 @@ print(f"Critical bug: {'Yes' if is_bug_critical else 'No'}")
 print(f"Fixing takes more than 8 hours: {'Yes' if takes_more_then_8_hours else 'No'}")
 print(f"Total cost exceeds $1,000: {'Yes' if total_cost_exceeds_1000 else 'No'}")
 print(f"Requires urgent attention: {'Yes' if bug_requires_attention else 'No'}")
+
