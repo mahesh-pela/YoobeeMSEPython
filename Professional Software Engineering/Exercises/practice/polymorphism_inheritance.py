@@ -8,7 +8,7 @@ class Dog(Animal):
 
 class Cat(Animal):
     def sound(self):
-        return "Meow"
+        return "Meow" 
 
 def make_sound(animal):
     print(animal.sound())
@@ -18,4 +18,5 @@ cat = Cat()
 
 make_sound(dog)
 make_sound(cat)
+
 
